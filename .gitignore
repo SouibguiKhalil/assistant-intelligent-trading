@@ -1,0 +1,20 @@
+# Variables d'environnement (Vos futures clés API OpenAI, Alpha Vantage...)
+.env
+*.env
+
+# Python (Fichiers temporaires de compilation)
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Données locales (Pour ne pas saturer GitHub avec votre base vectorielle)
+data/
+*.csv
+*.json
+*.sqlite3
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
